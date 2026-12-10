@@ -1,0 +1,441 @@
+.architecture {
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.architecture-header {
+  max-width: 740px;
+}
+
+.architecture-header .section-title span {
+  color: var(--accent);
+}
+
+.arch-scope-banner {
+  margin-top: 28px;
+  padding: 14px 18px;
+  border-left: 3px solid var(--accent-secondary);
+  border-radius: 0 10px 10px 0;
+  background: rgba(8, 13, 24, 0.6);
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.arch-scope-label,
+.arch-scope-banner strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.arch-diagram {
+  margin-top: 36px;
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: rgba(8, 13, 24, 0.55);
+}
+
+.arch-diagram-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.arch-diagram-title {
+  color: var(--accent-secondary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.arch-diagram-subtitle {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.arch-diagram-lanes {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.arch-lane {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.arch-lane-label {
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.arch-lane-nodes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.arch-lane-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.arch-node-wrapper {
+  display: flex;
+  align-items: stretch;
+  gap: 14px;
+}
+
+.arch-node {
+  flex: 1;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #14213a, #0d1423);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
+}
+
+.arch-node-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.arch-node-tag {
+  color: var(--accent-secondary);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.arch-node-step {
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.arch-node h3 {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.arch-node-module {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 3px 9px;
+  border: 1px solid rgba(79, 140, 255, 0.3);
+  border-radius: 6px;
+  background: rgba(79, 140, 255, 0.1);
+  color: var(--accent-secondary);
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.8rem;
+}
+
+.arch-node p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.arch-node-wide-body {
+  display: grid;
+  grid-template-columns: 0.9fr 1.4fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.arch-connector {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 52px;
+  color: var(--accent-secondary);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.arch-arrow {
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.arch-vertical-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 0;
+  color: var(--accent-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.arch-arrow-down {
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.arch-flow-section {
+  margin-top: 42px;
+}
+
+.arch-block-heading {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+}
+
+.arch-flow-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+  gap: 18px;
+}
+
+.arch-flow-card,
+.arch-data-card {
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #14213a, #0d1423);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
+}
+
+.arch-flow-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.arch-flow-number {
+  color: var(--accent-secondary);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.arch-flow-route {
+  padding: 3px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: rgba(8, 13, 24, 0.65);
+  color: var(--text-secondary);
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.74rem;
+}
+
+.arch-flow-card h4 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.arch-flow-card p {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.arch-boundary-grid {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.arch-data-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.arch-data-badge {
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.badge-persisted {
+  background: rgba(69, 212, 155, 0.12);
+  border: 1px solid rgba(69, 212, 155, 0.35);
+  color: #6ee7b7;
+}
+
+.badge-live {
+  background: rgba(79, 140, 255, 0.14);
+  border: 1px solid rgba(79, 140, 255, 0.35);
+  color: var(--accent-secondary);
+}
+
+.arch-data-target {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.arch-data-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.arch-data-intro {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.arch-data-intro code {
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(8, 13, 24, 0.65);
+  color: var(--accent-secondary);
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.84rem;
+}
+
+.arch-data-list {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.arch-data-list li {
+  position: relative;
+  padding-left: 18px;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.arch-data-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-secondary);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .arch-node:hover,
+  .arch-flow-card:hover,
+  .arch-data-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(103, 213, 255, 0.45);
+    box-shadow: 0 18px 38px rgba(0, 0, 0, 0.32),
+      0 0 26px rgba(79, 140, 255, 0.16);
+  }
+}
+
+.arch-node:focus-visible,
+.arch-node:focus-within,
+.arch-flow-card:focus-visible,
+.arch-flow-card:focus-within,
+.arch-data-card:focus-visible,
+.arch-data-card:focus-within {
+  transform: translateY(-5px);
+  border-color: rgba(103, 213, 255, 0.5);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.32),
+    0 0 26px rgba(79, 140, 255, 0.2);
+  outline: 2px solid rgba(103, 213, 255, 0.45);
+  outline-offset: 2px;
+}
+
+@media (max-width: 1024px) {
+  .arch-lane-nodes,
+  .arch-lane-three {
+    grid-template-columns: 1fr;
+  }
+
+  .arch-node-wrapper {
+    flex-direction: column;
+  }
+
+  .arch-connector {
+    flex-direction: row;
+    min-width: auto;
+    padding: 4px 0;
+  }
+
+  .arch-arrow {
+    transform: rotate(90deg);
+  }
+
+  .arch-node-wide-body {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .arch-boundary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .arch-diagram {
+    padding: 18px;
+  }
+
+  .arch-node,
+  .arch-flow-card,
+  .arch-data-card {
+    padding: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arch-node,
+  .arch-flow-card,
+  .arch-data-card {
+    transition: none;
+  }
+
+  .arch-node:hover,
+  .arch-node:focus-visible,
+  .arch-node:focus-within,
+  .arch-flow-card:hover,
+  .arch-flow-card:focus-visible,
+  .arch-flow-card:focus-within,
+  .arch-data-card:hover,
+  .arch-data-card:focus-visible,
+  .arch-data-card:focus-within {
+    transform: none;
+  }
+}
