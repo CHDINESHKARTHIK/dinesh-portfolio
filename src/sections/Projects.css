@@ -308,10 +308,72 @@
   color: var(--accent);
 }
 
+.project-workflow-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.project-workflow-card {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: rgba(8, 13, 24, 0.55);
+  transition: border-color 0.28s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .project-card:hover .project-workflow-card {
+    border-color: rgba(103, 213, 255, 0.22);
+  }
+}
+
+.project-workflow-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.project-workflow-number {
+  color: var(--accent-secondary);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.project-workflow-route {
+  padding: 3px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: rgba(8, 13, 24, 0.65);
+  color: var(--text-secondary);
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.74rem;
+}
+
+.project-workflow-title {
+  font-family: var(--font-heading);
+  font-size: 1.04rem;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.project-workflow-desc {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
 @media (max-width: 900px) {
   .project-details-grid {
     grid-template-columns: 1fr;
     gap: 24px;
+  }
+
+  .project-workflow-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -327,12 +389,17 @@
   .project-feature-list li {
     font-size: 0.93rem;
   }
+
+  .project-workflow-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .project-card,
   .project-github-btn,
-  .project-tech-tag {
+  .project-tech-tag,
+  .project-workflow-card {
     transition: none;
   }
 
